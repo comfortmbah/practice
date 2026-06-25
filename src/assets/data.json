@@ -1,0 +1,34 @@
+{
+    "jobs":[
+        {
+            "id":1,
+            "title":"Sr. React Developer",
+            "salary":50000,
+            "location":"Lagos"
+        },
+        {
+            "id":2,
+            "title":"Teacher",
+            "salary":5000,
+            "location":"Abuja"
+        },
+        {
+            "id":3,
+            "title":"Plumber",
+            "salary":60000,
+            "location":"Lagos"
+        },
+        {
+            "id":4,
+            "title":"Nurse",
+            "salary":10000,
+            "location":"Ibadan"
+        },
+        {
+            "id":5,
+            "title":"Medical Doctor",
+            "salary":58000,
+            "location":"Enugu"
+        }
+    ]
+}
